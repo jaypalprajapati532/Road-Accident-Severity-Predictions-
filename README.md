@@ -179,10 +179,10 @@ jupyter notebook Road_Accident_Severity_Prediction.ipynb
 **Jaypal Prajapati**  
 Data Engineer & Analyst | PGCP-DBDA (CDAC Noida) • M.Sc. Mathematics
 
-* **LinkedIn:** [linkedin.com/in/jaypal-prajapati](www.linkedin.com/in/jaypal-prajapati)
-* **GitHub:** [https://github.com](https://github.com/jaypalprajapati532)
-* **Email:** [jaypalprajapati532@gmail.com](jaypalprajapati532@gmail.com)
-* **Mobile:** [08934885558](08934885558)
+* **LinkedIn:** [linkedin.com/in/jaypal-prajapati](https://linkedin.com)
+* **GitHub:** [github.com/jaypalprajapati532](https://github.com/jaypalprajapati532)
+* **Email:** [jaypalprajapati532@gmail.com](mailto:jaypalprajapati532@gmail.com)
+* **Mobile:** +91 8934885558
 
 ⭐ *If you found this project useful, please star the repository!*
 
